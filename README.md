@@ -1,17 +1,25 @@
+
 # ☁️ Vaultic – Cloud Storage Platform
 
-A modern cloud storage platform built with **Angular, Java Spring Boot, Redis, and MinIO**, designed to provide reliable file management, efficient large-file uploads, and optimized metadata retrieval.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=angular,java,spring,redis,docker" alt="Angular, Java, Spring Boot, Redis, Docker" />
+  <br/>
+  <img src="https://img.shields.io/badge/MinIO-Object%20Storage-C72E49?style=for-the-badge&logo=minio&logoColor=white" alt="MinIO" />
+</p>
 
+<p align="center">
+  <b>A modern cloud storage platform for secure file management and efficient large-file uploads.</b>
+</p>
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=angular,java,spring,redis,docker](https://skillicons.dev/icons?i=angular,java,spring,redis,docker)" alt="Tech Stack" />   \<img src="[https://skillicons.dev/icons?i=minio](https://skillicons.dev/icons?i=minio)" alt="MinIO" /> \</p>
+<p align="center">
+  <a href="https://vaultic-abhijeett55.vercel.app/">Live Demo</a> •
+  <a href="https://github.com/abhijeett55">GitHub</a> •
+  <a href="https://www.linkedin.com/in/abhijeett55/">LinkedIn</a>
+</p>
 
-\<p align="center">   \<b>A modern cloud storage platform for secure file management and efficient large-file uploads.\</b> \</p>
+---
 
-\<p align="center">
-&#x20; \<a href="[https://vaultic-abhijeett55.vercel.app/](https://vaultic-abhijeett55.vercel.app/)">Live Demo\</a> •
-&#x20; \<a href="[https://github.com/abhijeett55](https://github.com/abhijeett55)">GitHub\</a> •
-&#x20; \<a href="[https://www.linkedin.com/in/abhijeett55/](https://www.linkedin.com/in/abhijeett55/)">LinkedIn\</a>
-\</p>
+🔗 **Live Demo:** [vaultic-abhijeett55.vercel.app](https://vaultic-abhijeett55.vercel.app/)
 
 ---
 
