@@ -23,12 +23,6 @@
 
 ---
 
-
-
-🔗 **Live Demo:** [vaultic-abhijeett55.vercel.app](https://vaultic-abhijeett55.vercel.app/)
-
----
-
 ## 🚀 Overview
 
 **Vaultic** is a cloud-based file storage application that enables users to upload, store, and manage files through a web-based interface.
