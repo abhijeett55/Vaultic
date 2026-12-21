@@ -1,5 +1,5 @@
 
-# ☁️ Vaultic – Cloud Storage Platform
+# Vaultic – Cloud Storage Platform
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=angular,java,spring,redis,docker" alt="Angular, Java, Spring Boot, Redis, Docker" />
